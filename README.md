@@ -1,1 +1,1 @@
-# ACM-IPC-Team-algo
+# ACM-IPC-Team-algo This code solves the ACM ICPC Team problem by finding the maximum number of topics a 2-person team can know and counting how many teams achieve that maximum. The `acmTeam` function checks all pairs of people, counts the combined topics they know (using `1` for known topics), and tracks the highest count and its frequency.
